@@ -53,4 +53,4 @@ Adresse Ip du noeud, n° du noeud, n° du noeud voisin.
 
 ## Auteur
 
-SEARLE Oliver 22210680 
+BOILLAT Clement 22103053 
